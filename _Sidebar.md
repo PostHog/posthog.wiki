@@ -1,9 +1,9 @@
 * [Home - Getting Started](https://github.com/PostHog/posthog/wiki)
   * [Deployment](https://github.com/PostHog/posthog/wiki/Deployment)
-  * Snippet installation
-  * Actions configuration
-  * JS integration
-* Features
+  * [Snippet installation](https://github.com/PostHog/posthog/wiki/Snippet-installation)
+  * [Actions configuration](https://github.com/PostHog/posthog/wiki/Actions-configuration)
+  * [JS integration](https://github.com/PostHog/posthog/wiki/JS-integration)
+* [Features](https://github.com/PostHog/posthog/wiki/Features)
   * Actions
     * Live actions
     * ACtion trends
