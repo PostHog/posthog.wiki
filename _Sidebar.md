@@ -1,9 +1,8 @@
-<ul>
-  <li>Docs</li>
+
     <ul>
-      <li>Getting started</li>
+      <li>[Home - Getting Started](https://github.com/PostHog/posthog/wiki)</li>
         <ul>
-          <li>Deployment</li>
+          <li>[Deployment](https://github.com/PostHog/posthog/wiki/Deployment)</li>
           <li>Snippet installation</li>
           <li>Actions configuration</li>
           <li>JS integration</li>
@@ -29,5 +28,4 @@
           <li>Product direction</li>
         </ul>
     </ul>
-  </li>
-</ul>
+  
