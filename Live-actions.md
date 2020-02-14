@@ -4,6 +4,8 @@ Get a sense in real time of how your Users are interacting with your site.
 
 This is a useful area for debugging.
 
+## Live Actions log
+
 To view this area, go to ‘Live actions’ in the left hand navigation:
 
 ![Left hand navigation - live actions selected](https://posthog.com/wp-content/uploads/2020/02/Screenshot-2020-02-09-at-16.32.37.png)
