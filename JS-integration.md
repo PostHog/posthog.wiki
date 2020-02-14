@@ -4,7 +4,7 @@ By default, PostHog captures every click on certain elements (like a, button, in
 
 `posthog.capture('[event-name]', {property1: 'value', property2: 'another value'});`
 
-## Identifying users
+## Identifying users
 
 To make sure you understand which user is performing actions within your app, you can identify users at any point. From the moment you make this call, all events will be identified with that distinct id.
 
