@@ -5,8 +5,8 @@
   * [JS integration](https://github.com/PostHog/posthog/wiki/JS-integration)
 * [Features](https://github.com/PostHog/posthog/wiki/Features)
   * [Actions](https://github.com/PostHog/posthog/wiki/Actions)
-    * Live actions
-    * ACtion trends
+    * [Live actions](https://github.com/PostHog/posthog/wiki/Live-actions)
+    * Action trends
   * Users
   * Events
   * Funnels
