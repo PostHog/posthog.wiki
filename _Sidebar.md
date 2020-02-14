@@ -4,7 +4,7 @@
   * [Actions configuration](https://github.com/PostHog/posthog/wiki/Actions-configuration)
   * [JS integration](https://github.com/PostHog/posthog/wiki/JS-integration)
 * [Features](https://github.com/PostHog/posthog/wiki/Features)
-  * Actions
+  * [Actions](https://github.com/PostHog/posthog/wiki/Actions)
     * Live actions
     * ACtion trends
   * Users
