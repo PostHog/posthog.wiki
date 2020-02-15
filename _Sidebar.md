@@ -9,7 +9,7 @@
     * [Action trends](https://github.com/PostHog/posthog/wiki/Action-trends)
   * [Users](https://github.com/PostHog/posthog/wiki/Users)
   * [Events](https://github.com/PostHog/posthog/wiki/Events)
-  * Funnels
+  * [Funnels](https://github.com/PostHog/posthog/wiki/Funnels)
 * Marketing
   * Conversion rate optimization
   * User behavior
