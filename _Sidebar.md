@@ -11,7 +11,7 @@
   * [Events](https://github.com/PostHog/posthog/wiki/Events)
   * [Funnels](https://github.com/PostHog/posthog/wiki/Funnels)
 * [Marketing](https://github.com/PostHog/posthog/wiki/Technical-Marketing)
-  * Conversion rate optimization
+  * [Conversion rate optimization](https://github.com/PostHog/posthog/wiki/Conversion-rate-optimization)
   * User behavior
 * PostHog direction
   * Product direction
