@@ -10,7 +10,7 @@
   * [Users](https://github.com/PostHog/posthog/wiki/Users)
   * [Events](https://github.com/PostHog/posthog/wiki/Events)
   * [Funnels](https://github.com/PostHog/posthog/wiki/Funnels)
-* Marketing
+* [Marketing](https://github.com/PostHog/posthog/wiki/Technical-Marketing)
   * Conversion rate optimization
   * User behavior
 * PostHog direction
