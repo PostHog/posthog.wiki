@@ -7,7 +7,7 @@
   * [Actions](https://github.com/PostHog/posthog/wiki/Actions)
     * [Live actions](https://github.com/PostHog/posthog/wiki/Live-actions)
     * [Action trends](https://github.com/PostHog/posthog/wiki/Action-trends)
-  * Users
+  * [Users](https://github.com/PostHog/posthog/wiki/Users)
   * Events
   * Funnels
 * Marketing
