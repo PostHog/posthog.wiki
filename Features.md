@@ -1,4 +1,4 @@
-NB email sales@posthog.com for growth and ultimate editions. We are seeking beta customers.
+NB email hey@posthog.com for growth and ultimate editions. We are seeking beta customers.
 
 |Category|Feature|Status|Notes|Free Edition|Growth Edition|Ultimate Edition|
 |--- |--- |--- |--- |--- |--- |--- |
