@@ -15,3 +15,4 @@
   * [User behavior](https://github.com/PostHog/posthog/wiki/User-behavior)
 * [PostHog direction](https://github.com/PostHog/posthog/wiki/posthog-direction)
   * [Product direction](https://github.com/PostHog/posthog/wiki/Product-direction)
+* [Scaling PostHog](https://github.com/PostHog/posthog/wiki/Scaling-PostHog)
