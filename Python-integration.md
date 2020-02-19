@@ -1,6 +1,6 @@
 # Python Integration
 
-[Click here for the Posthog-Python library](https://github.com/posthog/posthog-python)
+[Click here for the Posthog-Python library](https://github.com/posthog/posthog-python). This page of the docs refers specifically to the Posthog-Python library.
 
 Official PostHog Python library to capture and send events to any PostHog instance (including PostHog.com).
 
