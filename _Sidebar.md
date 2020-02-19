@@ -12,7 +12,7 @@
   * [Users](https://github.com/PostHog/posthog/wiki/Users)
   * [Events](https://github.com/PostHog/posthog/wiki/Events)
   * [Funnels](https://github.com/PostHog/posthog/wiki/Funnels)
-  * [Dashboard](https://github.com/PostHog/posthog/wiki/Dashboard)
+  * [Dashboards](https://github.com/PostHog/posthog/wiki/Dashboards)
 * [Marketing](https://github.com/PostHog/posthog/wiki/Technical-Marketing)
   * [Conversion rate optimization](https://github.com/PostHog/posthog/wiki/Conversion-rate-optimization)
   * [User behavior](https://github.com/PostHog/posthog/wiki/User-behavior)
