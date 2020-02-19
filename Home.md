@@ -10,7 +10,7 @@ PostHog gives you full control over all your customer's data, while being able t
 
 # Getting started
 
-Note: If you want us to host it for you, or if you are an enterprise customer and want to get in touch, email sales@posthog.com
+Note: If you want us to host it for you, or if you are a growth or enterprise customer and want to get in touch, email sales@posthog.com (we can provide more support, multi-user access and permissions, db integrations, audit logs, etc)
 
 There are four steps to follow next:
 
