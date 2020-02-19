@@ -2,6 +2,7 @@
   * [Deployment](https://github.com/PostHog/posthog/wiki/Deployment)
   * [Snippet installation](https://github.com/PostHog/posthog/wiki/Snippet-installation)
   * [Actions configuration](https://github.com/PostHog/posthog/wiki/Actions-configuration)
+* Integrations
   * [JS integration](https://github.com/PostHog/posthog/wiki/JS-integration)
   * [Python integration](https://github.com/PostHog/posthog/wiki/python-integration)
   * [Ruby integration](https://github.com/PostHog/posthog/wiki/ruby-integration)
