@@ -1,8 +1,6 @@
 Actions are PostHog’s way of easily cleaning up a large amount of Event data.
 
-An Action is one or more events that you have decided to put into a manually-labelled bucket.
-
-You must use Actions to use Funnels, Live actions and Trends.
+Actions consist of one or more events that you have decided to put into a manually-labelled bucket. They're used in Funnels, Live actions and Trends.
 
 For example, a typical action might be one of the following:
 
