@@ -49,3 +49,15 @@ yarn build
 pip install -r requirements.txt
 gunicorn posthog.wsgi --config gunicorn.config.py --log-file -
 ```
+
+## How much will running PostHog cost me?
+
+### Heroku
+
+Using a hobby-dev instance and hobby-dev postgres database (14$/month), you should be able to handle up to about 100k events/day, with about a 100 day history.
+
+With the next step up, standard-1x and standard-0 postgres (100$/month), you should be able to handle about 1M/events/day with over a year's worth of history.
+
+### AWS
+
+Are you running AWS? Let us know how much you're spending for what kind of event volume.
