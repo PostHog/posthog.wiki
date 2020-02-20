@@ -1,3 +1,27 @@
+## Sending events
+
+To send events to PostHog, you can use any of our libraries OR any Mixpanel library by changing the api_host setting to `https://[your-instance].herokuapp.com/capture/`.
+
+If you'd prefer to do the requests yourself, you can send events in the following format
+
+```
+POST https://[your-instance].herokuapp.com/capture/
+Content-Type: application/json
+Body:
+{
+    "api_key": "[your api key in /setup]",
+    "event": "[event name]",
+    "properties": {
+        "distinct_id": "[your users' distinct id]",
+        "key1": "value1",
+        "key2": "value2",
+    }
+}
+```
+
+
+## Reading data from PostHog
+
 PostHog provides a detailed API. This is [documented here](https://app.posthog.com/redoc/).
 
 There are some new areas of the API that are not yet in that documentation - we are working on this.
