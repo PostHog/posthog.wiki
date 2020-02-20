@@ -1,22 +1,3 @@
-## Vision
-
-Our vision is to become the world's leading customer data platform. We can be the core infrastructure that every software company uses to power their product, marketing and sales teams with.
-
-Being driven by an open source core means we can do this in a way that respects user privacy and encourages innovation.
-
-## Values
-
-### Directness
-
-We have very high standards – but that can mean speed as often as it means quality. We are building the third generation of analytics so we must compete through these two things. Directness is key to holding each other to a high bar.
-
-### Go where the ball is going
-
-You don’t win by following the leader.
-
-### Never grow up
-We are agile, and lean towards shipping over complete refinement. This energy is critical.
-
 ## Story
 
 James started as a developer, then used to run a multi-million dollar monthly online marketing budget. Tim ran R&D, has deep development experience, and used to work with James. Tim can build stuff fast.
@@ -34,4 +15,3 @@ In the process of building their own product’s tracking system, James and Tim 
 The ‘Post’ in PostHog comes from the concept of ex post facto laws – laws that are applied retroactively. The parallel is by auto-capturing event data, we can help you draw meanings after your users are long gone.
 
 ‘Hog’ comes from hedgehogs.  Not only is the collective noun an array (and we’re the most developer-focussed product analytics provider), but they’re friendly whilst being able to protect what matters. In our case, this represents open sourcing parts of our platform and providing our users with control over their user data.
-
