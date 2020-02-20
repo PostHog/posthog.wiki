@@ -13,9 +13,9 @@ The reason this exists is that whilst the default snippet captures every click o
 
 You can either load the snippet as a script in your HTML:
 ```html
-<script src="https://t.posthog.com/static/array.js"></script>
+<script src="https://[your-instance]/static/array.js"></script>
 <script>
-    posthog.init("[your-token]")
+    posthog.init("[your-token]", {api_host: 'https://[your-instance]'})
 </script>
 ```
 
@@ -31,7 +31,7 @@ npm install --save posthog-js
 And then include it in your files
 ```js
 import { posthog } from 'posthog-js';
-posthog.init("[your-token]");
+posthog.init("[your-token]", {api_host: 'https://[your-instance]'});
 ```
 
 # Usage
