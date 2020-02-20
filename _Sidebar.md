@@ -4,6 +4,7 @@
   * [Actions configuration](https://github.com/PostHog/posthog/wiki/Actions-configuration)
 * Integrations
   * [JS integration](https://github.com/PostHog/posthog/wiki/JS-integration)
+  * [Node integration](https://github.com/PostHog/posthog/wiki/node-integration)
   * [Python integration](https://github.com/PostHog/posthog/wiki/python-integration)
   * [Ruby integration](https://github.com/PostHog/posthog/wiki/ruby-integration)
   * [API](https://github.com/PostHog/posthog/wiki/API)
