@@ -34,6 +34,11 @@ You should be able to see a list of events, when they took place and the path co
 
 You should be able to see a list of events, when they took place and the path containing the URL you visited.
 
+## Ignore/censure elements
+PostHog does lots of things to make sure it doesn't capture any sensitive data from your website. If there are other elements you don't want to be captured, you can add the `ph-no-capture` class name.
+
+`<button class='ph-no-capture'>Sensitive information here</button>`
+
 ## Event tracking via API (instead of JavaScript)
 
 You can choose not to use a JavaScript snippet, and can instead push events to the PostHog API. See the Events documentation for more detail.
