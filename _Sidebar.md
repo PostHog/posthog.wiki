@@ -6,6 +6,7 @@
   * [JS integration](https://github.com/PostHog/posthog/wiki/JS-integration)
   * [Python integration](https://github.com/PostHog/posthog/wiki/python-integration)
   * [Ruby integration](https://github.com/PostHog/posthog/wiki/ruby-integration)
+  * [API](https://github.com/PostHog/posthog/wiki/API)
 * [Features](https://github.com/PostHog/posthog/wiki/Features)
   * [Actions](https://github.com/PostHog/posthog/wiki/Actions)
     * [Live actions](https://github.com/PostHog/posthog/wiki/Live-actions)
