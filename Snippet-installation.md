@@ -38,7 +38,8 @@ You should be able to see a list of events, when they took place and the path co
 PostHog does lots of things to make sure it doesn't capture any sensitive data from your website. If there are other elements you don't want to be captured, you can add the `ph-no-capture` class name.
 
 ```html
-<button class='ph-no-capture'>Sensitive information here</button>```
+<button class='ph-no-capture'>Sensitive information here</button>
+```
 
 ## Event tracking via API (instead of JavaScript)
 
