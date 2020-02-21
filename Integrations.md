@@ -1,4 +1,4 @@
-PostHog provides a bunch of libraries to 
+PostHog provides a bunch of libraries to send events from your app to your PostHog instance.
 
 ### [JS](https://github.com/PostHog/posthog/wiki/JS-integration)
 
@@ -7,3 +7,5 @@ PostHog provides a bunch of libraries to
 ### [Python](https://github.com/PostHog/posthog/wiki/python-integration)
 
 ### [Ruby](https://github.com/PostHog/posthog/wiki/ruby-integration)
+
+### [REST API](https://github.com/PostHog/posthog/wiki/api)
