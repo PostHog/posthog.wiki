@@ -50,6 +50,9 @@ pip install -r requirements.txt
 gunicorn posthog.wsgi --config gunicorn.config.py --log-file -
 ```
 
+### Running behind a proxy?
+See [running behind a proxy](https://github.com/PostHog/posthog/wiki/Running-behind-a-proxy)
+
 ## How much will running PostHog cost me?
 
 ### Heroku
