@@ -27,6 +27,12 @@ To debug, you can set debug mode.
 posthog.debug = True
 ```
 
+To make sure no calls happen during your tests, you can disable them.
+```python
+if settings.TEST:
+    posthog.disabled = True
+```
+
 ## Making calls
 
 ### Capture
