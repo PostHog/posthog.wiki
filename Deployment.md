@@ -20,7 +20,7 @@ For a production installation you have a few options:
 
 Heroku is the quickest way to get a production PostHog environment up-and-running.
 
-We recommend getting at the very least a `hobby-dev` Postgres and Dyno for low volumes of events.
+We recommend getting at the very least a `hobby-dev` Postgres and Dyno for low volumes of events. If you run on the 'free' tier there will be a big lag if you're site hasn't been visited for a while.
 
 ### Docker
 
