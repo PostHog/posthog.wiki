@@ -8,7 +8,7 @@ Make sure you have the IS_BEHIND_PROXY environment variable set to true
 
 You need to make sure your proxy server is sending X-Forwarded-For headers. For NGINX, that config should look something like:
 
-```json
+```nginx
     location / {
         proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
         proxy_set_header Host $http_host;
