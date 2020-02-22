@@ -10,6 +10,7 @@ This image has everything you need to try out PostHog locally! It will set up a 
 
 [![Deploy](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy?template=https://github.com/posthog/posthog)
 
+
 ## Production installation
 
 The preview image has Postgres running locally and runs in debug mode.
@@ -21,6 +22,8 @@ For a production installation you have a few options:
 Heroku is the quickest way to get a production PostHog environment up-and-running.
 
 We recommend getting at the very least a `hobby-dev` Postgres and Dyno for low volumes of events. If you run on the 'free' tier there will be a big lag if you're site hasn't been visited for a while.
+
+[Click here](https://github.com/PostHog/posthog/wiki/Upgrading-PostHog) for instructions on upgrading PostHog on Heroku to the latest version.
 
 ### Docker
 
