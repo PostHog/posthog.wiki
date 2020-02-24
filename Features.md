@@ -25,5 +25,5 @@ NB email hey@posthog.com for growth and ultimate editions. We are seeking beta c
 ||Installation service|✔|We set you up, free.||✔|✔|
 ||Email support|✔|||✔|✔|
 ||Private chat / Slack support|✔|||✔|✔|
-||Slack community|✔|Coming soon|✔|✔|✔|
+||Slack community|✔||✔|✔|✔|
 ||Phone support|✔||||✔|
