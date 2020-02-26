@@ -35,6 +35,13 @@ posthog.init("[your-token]", {api_host: 'https://[your-instance]'});
 ```
 
 # Usage
+## Autocapture
+
+Just by calling `posthog.init` above, you're already automatically capturing
+- **pageviews**, including URLS
+- **autocaptured events**, any click or change of input or submission of `a`, `button`, `form`, `input`, `select`, `textarea`, `label`
+
+
 ## Sending events
 
 This allows you to send more context than the basic event info that PostHog captures whenever a user does something. In that case, you can send an event with any metadata you may have.
