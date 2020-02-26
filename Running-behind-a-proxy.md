@@ -17,3 +17,7 @@ You need to make sure your proxy server is sending X-Forwarded-For headers. For 
         proxy_pass http://127.0.0.1:8000;
     }
 ```
+
+## Infinite redirect
+
+Some users have reported getting infinite redirects running behind a proxy. You can set the `DISABLE_SECURE_SSL_REDIRECT` variable to make PostHog run using http.
