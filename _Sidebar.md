@@ -1,5 +1,6 @@
 * [Home - Getting Started](https://github.com/PostHog/posthog/wiki)
   * [Deployment](https://github.com/PostHog/posthog/wiki/Deployment)
+    * [Running behind a proxy](https://github.com/PostHog/posthog/wiki/Running-behind-a-proxy)
   * [Snippet installation](https://github.com/PostHog/posthog/wiki/Snippet-installation)
   * [Actions configuration](https://github.com/PostHog/posthog/wiki/Actions-configuration)
 * [Integrations](https://github.com/PostHog/posthog/wiki/Integrations)
