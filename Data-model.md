@@ -13,6 +13,7 @@
 ## Element
 At the moment, we're storing every element for every event, which means there's quite a lot of duplication. This is something that needs to be optimised.
 
+
 | Property | Type | Description |
 | --- | --- | --- |
 | **event_id** | ForeignKey(Event) | Link to the event |
