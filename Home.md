@@ -8,9 +8,9 @@ We strongly believe 3rd party analytics don't work anymore in a world of Cookie 
 
 PostHog gives you full control over all your customer's data, while being able to do powerful analytics.
 
-We see lots of larger companies who can't send their data to 3rd party tracking services for cost or privacy reasons. They end up with a complex data pipeline into a data lake and then an analytics platform on top.
+We see lots of larger companies who can't send their data to 3rd party tracking services for cost or privacy reasons. They end up with a complex data pipeline into a data lake and then an analytics platform on top. Data analysts end up being the only people who understand it.
 
-We solve that - we let every person in the company have easy access to product analytics that they can understand and use independently.
+We solve that - we let every person in the company have easy access to product analytics that they can understand and use independently, even at massive scale, and without sending data to 3rd parties.
 
 # Getting started
 
