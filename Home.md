@@ -8,6 +8,10 @@ We strongly believe 3rd party analytics don't work anymore in a world of Cookie 
 
 PostHog gives you full control over all your customer's data, while being able to do powerful analytics.
 
+We see lots of larger companies who can't send their data to 3rd party tracking services for cost or privacy reasons. They end up with a complex data pipeline into a data lake and then an analytics platform on top.
+
+We solve that - we let every person in the company have easy access to product analytics that they can understand and use independently.
+
 # Getting started
 
 Note: If you want us to host it for you, or if you are a growth or enterprise customer and want to get in touch, email sales@posthog.com (we can provide more support, multi-user access and permissions, db integrations, audit logs, etc)
