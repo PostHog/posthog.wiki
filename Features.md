@@ -5,7 +5,7 @@ NB email sales@posthog.com if you wish to be upgraded.
 |Product/website tracking|Retroactive JS event capture|✔️||✔|✔|✔|
 ||Events / User API|✔️||✔|✔|✔|
 ||Event log|✔️||✔|✔|✔|
-|Permissions|Multiple users|✔️|||✔|✔|
+|Permissions|Multiple users|✔️||✔|✔|✔|
 ||User roles|-️|In development|||✔|
 |User engagement|Action history|✔️||✔|✔|✔|
 ||Event history|✔️||✔|✔|✔|
