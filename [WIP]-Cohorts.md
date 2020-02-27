@@ -10,15 +10,32 @@ You can use the cohorts to:
   * "Are people at company X using the app much?"
   * "Is the number of Daily Active Users going up or down over time?"
 
-
 # Creating a new cohort
 
 Go to 'Users' in the left hand navigation.
 
+![left hand navigation for cohorts](https://posthog-static-files.s3.us-east-2.amazonaws.com/Documentation-Assets/Screenshot+2020-02-27+at+15.34.56.png)
+
+Then click '+ new cohort':
+
+![+ new cohort button](https://posthog-static-files.s3.us-east-2.amazonaws.com/Documentation-Assets/Screenshot+2020-02-27+at+15.35.02.png)
+
+## Cohort settings
+
+There are three key settings for a cohort:
+
+![Three key cohort settings](https://posthog-static-files.s3.us-east-2.amazonaws.com/Documentation-Assets/Screenshot+2020-02-27+at+15.44.30.png)
+
+You can group users who have performed certain [actions](https://github.com/PostHog/posthog/wiki/Actions-configuration). You need to already have configured actions for that to work.
+
+You can also group users who have a certain property in common. Commonly, this used to combine users at a certain team, or from a certain marketing campaign via their UTM tags, or whatever other static property you need.
+
+You can add together multiple conditions by using the 'New group' button. This acts as an AND function.
+
+## Adjusting time frames
+
+You may only want users who have performed a certain action within a certain timeframe.
+
+On setting the cohort to 'user has *action*', you will be presented with the following:
 
 
-
-
-
-
-  
