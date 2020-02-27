@@ -62,8 +62,10 @@ See [running behind a proxy](https://github.com/PostHog/posthog/wiki/Running-beh
 
 Using a hobby-dev instance and hobby-dev postgres database (14$/month), you should be able to handle up to about 100k events/day, with about a 100 day history.
 
-With the next step up, standard-1x and standard-0 postgres (100$/month), you should be able to handle about 1M/events/day with over a year's worth of history.
+With the next step up, 2-3x hobby-dev instances and standard-0 postgres (64$/month), you should be able to handle about 1M/events/day with over a year's worth of history.
 
 ### AWS
 
-Are you running AWS? Let us know how much you're spending for what kind of event volume.
+If running costs are a concern, AWS is likely to be a cheaper option, especially if you can commit to buy reserved instances for a year. This does come at the cost of ease-of-deployment.
+
+If you've deployed on AWS, let us know how and how much your spending roughly so we can imporve this guide :-).
