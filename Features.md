@@ -2,7 +2,7 @@ NB email sales@posthog.com if you wish to be upgraded.
 
 |Category|Feature|Status|Notes|Free Edition|Growth Edition|Ultimate Edition|
 |--- |--- |--- |--- |--- |--- |--- |
-|Product/website tracking|Retroactive JS event capture|✔️|Reduces developer workload!|✔|✔|✔|
+|Product/website tracking|Retroactive JS event capture|✔️||✔|✔|✔|
 ||Events / User API|✔️||✔|✔|✔|
 ||Event log|✔️||✔|✔|✔|
 |Permissions|Multiple users|✔️|||✔|✔|
@@ -11,14 +11,14 @@ NB email sales@posthog.com if you wish to be upgraded.
 ||Event history|✔️||✔|✔|✔|
 ||Page history|✔️||✔|✔|✔|
 |Hosting|Self-hosted|✔️||✔|✔|✔|
-||Managed hosting|✔️|Extra fee based on volume applies, speak to us||✔|✔|
+||Managed hosting|✔️||✔|✔|✔|
 ||Custom databases|✔||||✔|
-||Privacy friendly|✔️|No one else does this!|✔|✔|✔|
-||Adblocker friendly|✔️||✔|✔|✔|
+||Privacy friendly|✔️|With self-hosted|✔|✔|✔|
+||Adblocker friendly|✔️|With self-hosted|✔|✔|✔|
 |Conversion rate optimization|Funnel tracking|✔️||✔|✔|✔|
 ||Funnel metric user segmentation|✔️||✔|✔|✔|
-||Funnel metric UTM segmentation|✔️|||✔|✔|
-||User path exit tracking|-️|In development||✔|✔|
+||Funnel metric UTM segmentation|✔️||✔|✔|✔|
+||User path exit tracking|✔||✔|✔|✔|
 |Reduce customer churn|Engagement scoring|-️|In development|✔|✔|✔|
 ||Retention tracking|-️|In development|✔|✔|✔|
 |Support|Docker self-serve installation|✔||✔|||
