@@ -17,7 +17,7 @@ NB email sales@posthog.com if you wish to be upgraded.
 ||Page history|✔️||✔|✔|✔|
 |Hosting|Self-hosted|✔️||✔|✔|✔|
 ||Managed hosting|✔️||✔|✔|✔|
-||Custom databases|✔||||✔|
+||Custom databases (ie Snowflake / ClickHouse)|✔||||✔|
 ||Privacy friendly|✔️|With self-hosted|✔|✔|✔|
 ||Adblocker friendly|✔️|With self-hosted|✔|✔|✔|
 |Conversion rate optimization|Funnel tracking|✔️||✔|✔|✔|
