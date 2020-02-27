@@ -3,6 +3,12 @@ NB email sales@posthog.com if you wish to be upgraded.
 |Category|Feature|Status|Notes|Free Edition|Growth Edition|Ultimate Edition|
 |--- |--- |--- |--- |--- |--- |--- |
 |Product/website tracking|Retroactive JS event capture|✔️||✔|✔|✔|
+||Python client|✔️||✔|✔|✔|
+||JS client|✔️||✔|✔|✔|
+||Ruby client|✔️||✔|✔|✔|
+||Node client|✔️||✔|✔|✔|
+||Go client|✔️||✔|✔|✔|
+||API|✔️||✔|✔|✔|
 ||Events / User API|✔️||✔|✔|✔|
 ||Event log|✔️||✔|✔|✔|
 |Permissions|Multiple users|✔️||✔|✔|✔|
