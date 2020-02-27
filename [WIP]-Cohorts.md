@@ -13,6 +13,11 @@ You can use the cohorts to:
 
 # Creating a new cohort
 
+Go to 'Users' in the left hand navigation.
+
+
+
+
 
 
 
