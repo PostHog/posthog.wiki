@@ -8,8 +8,7 @@ NB email sales@posthog.com if you wish to be upgraded.
 ||Ruby client|✔️||✔|✔|✔|
 ||Node client|✔️||✔|✔|✔|
 ||Go client|✔️||✔|✔|✔|
-||API|✔️||✔|✔|✔|
-||Events / User API|✔️||✔|✔|✔|
+||Full API|✔️||✔|✔|✔|
 ||Event log|✔️||✔|✔|✔|
 |Permissions|Multiple users|✔️||✔|✔|✔|
 ||User roles|-️|In development|||✔|
