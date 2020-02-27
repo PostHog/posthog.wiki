@@ -25,7 +25,7 @@ NB email sales@posthog.com if you wish to be upgraded.
 ||Funnel metric user segmentation|✔️||✔|✔|✔|
 ||Funnel metric UTM segmentation|✔️||✔|✔|✔|
 ||User path exit tracking|✔||✔|✔|✔|
-||a/b testing|✔|||✔|✔|
+||a/b testing|✔|-|In development|✔|✔|
 |Reduce customer churn|Engagement scoring|-️|In development|✔|✔|✔|
 ||Retention tracking|-️|In development||✔|✔|
 |Support|Docker self-serve installation|✔||✔|||
