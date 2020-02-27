@@ -15,6 +15,7 @@ NB email sales@posthog.com if you wish to be upgraded.
 |User engagement|Action history|✔️||✔|✔|✔|
 ||Event history|✔️||✔|✔|✔|
 ||Page history|✔️||✔|✔|✔|
+||Cohorts|✔️|Includes teams for B2B|✔|✔|✔|
 |Hosting|Self-hosted|✔️||✔|✔|✔|
 ||Managed hosting|✔️||✔|✔|✔|
 ||Custom databases (ie Snowflake / ClickHouse)|✔||||✔|
