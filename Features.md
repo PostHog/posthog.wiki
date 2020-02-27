@@ -23,7 +23,7 @@ NB email sales@posthog.com if you wish to be upgraded.
 ||Retention tracking|-️|In development||✔|✔|
 |Support|Docker self-serve installation|✔||✔|||
 ||Heroku self-serve installation|✔|We set you up, free.|✔|||
-||Installation service|✔|We set you up, free.||✔|✔|
+||Installation service|✔|||✔|✔|
 ||Email support|✔|||✔|✔|
 ||Private chat / Slack support|✔|||✔|✔|
 ||Slack community|✔||✔|✔|✔|
