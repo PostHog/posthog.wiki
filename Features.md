@@ -20,8 +20,9 @@ NB email sales@posthog.com if you wish to be upgraded.
 ||Funnel metric UTM segmentation|✔️||✔|✔|✔|
 ||User path exit tracking|✔||✔|✔|✔|
 |Reduce customer churn|Engagement scoring|-️|In development|✔|✔|✔|
-||Retention tracking|-️|In development|✔|✔|✔|
+||Retention tracking|-️|In development||✔|✔|
 |Support|Docker self-serve installation|✔||✔|||
+||Heroku self-serve installation|✔|We set you up, free.|✔|||
 ||Installation service|✔|We set you up, free.||✔|✔|
 ||Email support|✔|||✔|✔|
 ||Private chat / Slack support|✔|||✔|✔|
