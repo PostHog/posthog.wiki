@@ -19,6 +19,7 @@
     * [Cohorts](https://github.com/PostHog/posthog/wiki/Cohorts)
   * [Events](https://github.com/PostHog/posthog/wiki/Events)
   * [Funnels](https://github.com/PostHog/posthog/wiki/Funnels)
+  * [Paths](https://github.com/PostHog/posthog/wiki/Paths)
   * [Dashboards](https://github.com/PostHog/posthog/wiki/Dashboards)
 * [Marketing](https://github.com/PostHog/posthog/wiki/Technical-Marketing)
   * [Conversion rate optimization](https://github.com/PostHog/posthog/wiki/Conversion-rate-optimization)
