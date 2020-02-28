@@ -44,4 +44,10 @@ On setting the cohort to 'user has *action*', you will be presented with the fol
 
 We are working to [expand the power of this filter](https://github.com/PostHog/posthog/issues/199).
 
- 
+# Viewing users in a cohort
+
+Go to Users > Cohorts in the left hand navigation:
+
+![where to view the users in a cohort](https://posthog-static-files.s3.us-east-2.amazonaws.com/Documentation-Assets/Screenshot+2020-02-27+at+16.10.06.png)
+
+Select the cohort you want to view by clicking it, and you'll be presented with a list
