@@ -42,6 +42,8 @@ docker-compose build
 docker-compose up -d
 ```
 
+If you run your Postgres database somewhere else (like RDS, or just a different server) you can set the DATABASE_URL property, and remove `services -> db` and `depends_on: - db` from your docker-compose file.
+
 ### From source
 1. Make sure you have Python >= 3.7 and pip installed
 2. [Install Yarn](https://classic.yarnpkg.com/en/docs/install/#mac-stable)
