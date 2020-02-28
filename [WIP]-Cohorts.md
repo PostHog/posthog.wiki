@@ -28,7 +28,9 @@ There are three key settings for a cohort:
 
 You can group users who have performed certain [actions](https://github.com/PostHog/posthog/wiki/Actions-configuration). You need to already have configured actions for that to work.
 
-You can also group users who have a certain property in common. Commonly, this used to combine users at a certain team, or from a certain marketing campaign via their UTM tags, or whatever other static property you need.
+You can also group users who have a certain property in common. Commonly, this used to combine users at a certain team, or from a certain marketing campaign via their UTM tags, or whatever other static property you need:
+
+![user cohorts - properties menu](https://posthog-static-files.s3.us-east-2.amazonaws.com/Documentation-Assets/Screenshot+2020-02-27+at+15.58.24.png)
 
 You can add together multiple conditions by using the 'New group' button. This acts as an AND function.
 
@@ -38,4 +40,8 @@ You may only want users who have performed a certain action within a certain tim
 
 On setting the cohort to 'user has *action*', you will be presented with the following:
 
+![cohort - user action date range selection](https://posthog-static-files.s3.us-east-2.amazonaws.com/Documentation-Assets/Screenshot+2020-02-27+at+15.59.50.png)
 
+We are working to [expand the power of this filter](https://github.com/PostHog/posthog/issues/199).
+
+ 
