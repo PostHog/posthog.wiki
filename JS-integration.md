@@ -120,7 +120,3 @@ To create a minified production version, run
 ```bash
 yarn build
 ```
-
-# Contributions
-
-Contributions are very welcome! Please open a PR and we'll review it asap. If you have any questions, open a Pull Request and just ask, or email hey@posthog.com.
