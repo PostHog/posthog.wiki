@@ -41,6 +41,16 @@ Just by calling `posthog.init` above, you're already automatically capturing
 - **pageviews**, including URLS
 - **autocaptured events**, any click or change of input or submission of `a`, `button`, `form`, `input`, `select`, `textarea`, `label`
 
+## Ignore/censure elements
+PostHog does lots of things to make sure it doesn't capture any sensitive data from your website. If there are other elements you don't want to be captured, you can add the `ph-no-capture` class name.
+
+```html
+<button class='ph-no-capture'>Sensitive information here</button>
+```
+
+## Website vs App
+
+We recommend putting PostHog both on your homepage and your application if applicable. That means you'll be able to follow a user from the moment they come onto your website, all the way through signup and actually using your product.
 
 ## Sending events
 
