@@ -17,6 +17,8 @@ Since PostHog captures so many events, it is important to define Actions in the 
 
 Actions are used to build funnels and to view the most important user behaviour later on.
 
+You can watch a short training video on Actions here - https://www.youtube.com/watch?v=7RcVfsXHG58
+
 # Defining actions
 
 Important: to define your actions, read the Actions docs.
