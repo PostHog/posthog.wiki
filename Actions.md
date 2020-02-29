@@ -20,7 +20,7 @@ To get started with Actions, go to the Actions section in the left hand navigati
 
 ### Pre-Requisites
 
-Before creating an Action, you must have provided the domain you will be using PostHog on. This should be the root domain where you application is hosted, ie http://example.com. Do this by visiting Setup > Setup your PostHog account.
+Before creating an Action, you must have provided the domain you will be using PostHog on. This should be the root domain where your application is hosted, ie http://example.com. Do this by visiting Setup > Setup your PostHog account.
 
 ### Getting started
 
