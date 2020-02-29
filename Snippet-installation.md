@@ -18,6 +18,10 @@ Now, under ‘Integrate PostHog’, copy the code snippet.
 
 Paste this into the  tags of your application, ideally just above the </head> tag.
 
+## Website vs App
+
+We recommend putting PostHog both on your homepage and your application if applicable. That means you'll be able to follow a user from the moment they come onto your website, all the way through signup and actually using your product.
+
 ## Verify events tracking
 
 To check events tracking is working, navigate to your application and check you can see the snippet in the right place.
