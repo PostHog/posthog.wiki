@@ -4,6 +4,7 @@ PostHog captures almost every event by default.
 * Every form submission
 
 The advantage of this approach (the vast majority of other tracking software requires you to push events) is that it means you will never lose any tracking data.
+You can watch a short training video on Actions here - https://www.youtube.com/watch?v=7RcVfsXHG58
 
 # Events PostHog does not capture
 
@@ -16,8 +17,6 @@ Examples of events PostHog does not capture are:
 Since PostHog captures so many events, it is important to define Actions in the system.
 
 Actions are used to build funnels and to view the most important user behaviour later on.
-
-You can watch a short training video on Actions here - https://www.youtube.com/watch?v=7RcVfsXHG58
 
 # Defining actions
 
