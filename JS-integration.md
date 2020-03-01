@@ -92,6 +92,19 @@ posthog.capture('$pageview');
 
 This will automatically send the current URL.
 
+## Opt users out
+
+PostHog JS offers a function to opt users out based on the cookie dialog.
+
+`posthog.opt_out_captureing();`
+
+The function call to see if a user has opted out
+
+`posthog.has_opted_out_captureing();`
+
+To opt a user back in
+`posthog.opt_in_captureing();`
+
 ## Complete signup psuedocode
 
 As an example, here is how to put some of the above concepts together.
