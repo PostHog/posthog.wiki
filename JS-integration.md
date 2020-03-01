@@ -96,14 +96,20 @@ This will automatically send the current URL.
 
 PostHog JS offers a function to opt users out based on the cookie dialog.
 
-`posthog.opt_out_captureing();`
+```js
+posthog.opt_out_captureing();
+```
 
 The function call to see if a user has opted out
 
-`posthog.has_opted_out_captureing();`
+```js
+posthog.has_opted_out_captureing();
+```
 
 To opt a user back in
-`posthog.opt_in_captureing();`
+```js
+posthog.opt_in_captureing();
+```
 
 ## Complete signup psuedocode
 
