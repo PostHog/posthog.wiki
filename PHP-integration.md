@@ -10,7 +10,7 @@ Add the following to composer.json
 ```
 {
     "require": {
-        "posthog/posthog-ruby": "1.0.*"
+        "posthog/posthog-php": "1.0.*"
     }
 }
 ```
