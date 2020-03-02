@@ -93,7 +93,7 @@ posthog.alias('anonymous session id', 'distinct id')
 If you're aiming for a full back-end implementation of PostHog, you can send pageviews from your backend
 
 ```python
-posthog.capture('$pageview', {'$current_url': 'https://example.com'})
+posthog.capture('distinct id', '$pageview', {'$current_url': 'https://example.com'})
 ```
 
 ## Django
