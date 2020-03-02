@@ -94,6 +94,18 @@ client.Enqueue(posthog.Alias{
   Alias: "user:12345"
 })
 ```
+### Sending page views
+
+If you're aiming for a full back-end implementation of PostHog, you can send page views from your backend
+
+```go
+client.Enqueue(posthog.Capture{
+  DistinctId: "test-user",
+  Event:      "$pageview",
+  Properties: posthog.NewProperties().
+    Set("$current_url", "https://example.com"),
+})
+```
 
 ## Thank you
 
