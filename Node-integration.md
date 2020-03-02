@@ -91,6 +91,13 @@ client.alias({
 })
 ```
 
+### Sending page views
+
+If you're aiming for a full back-end implementation of PostHog, you can send pageviews from your backend
+
+```js
+posthog.capture('$pageview', {'$current_url': 'https://example.com'})
+```
 
 # Development
 
