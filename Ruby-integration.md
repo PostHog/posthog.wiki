@@ -104,7 +104,8 @@ posthog.capture({
     properties: {
         $current_url: 'https://example.com'
     }
-})```
+})
+```
 
 # Development
 
