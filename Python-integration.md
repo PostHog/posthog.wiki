@@ -88,6 +88,14 @@ For example:
 posthog.alias('anonymous session id', 'distinct id')
 ```
 
+### Sending page views
+
+If you're aiming for a full back-end implementation of PostHog, you can send pageviews from your backend
+
+```python
+posthog.capture('$pageview', {'$current_url': 'https://example.com'})
+```
+
 ## Django
 
 For Django, you can do the initialisation of the key in the AppConfig, so that it's available everywhere.
