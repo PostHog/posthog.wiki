@@ -100,6 +100,20 @@ PostHog::alias(array(
 ));
 ```
 
+### Sending page views
+
+If you're aiming for a full back-end implementation of PostHog, you can send pageviews from your backend
+
+```php
+PostHog::capture(array(
+  'distinctId' => 'user:123',
+  'event' => '$pageview',
+  'properties' => array(
+    '$current_url' => 'https://example.com'
+  )
+));
+```
+
 ## Development
 ### How to release
 
