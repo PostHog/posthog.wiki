@@ -98,8 +98,13 @@ posthog.alias({
 If you're aiming for a full back-end implementation of PostHog, you can send pageviews from your backend
 
 ```ruby
-posthog.capture('$pageview', {$current_url: 'https://example.com'})
-```
+posthog.capture({
+    distinct_id: 'distinct id',
+    event: '$pageview',
+    properties: {
+        $current_url: 'https://example.com'
+    }
+})```
 
 # Development
 
