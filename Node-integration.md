@@ -84,7 +84,7 @@ An `alias` call requires
 - `alias` the unique ID of the user before
 
 For example:
-```ruby
+```js
 client.alias({
   distinctId: "user:123",
   alias: "user:12345",
@@ -96,8 +96,13 @@ client.alias({
 If you're aiming for a full back-end implementation of PostHog, you can send pageviews from your backend
 
 ```js
-posthog.capture('$pageview', {'$current_url': 'https://example.com'})
-```
+client.capture({
+  distinctId: 'distinct id',
+  event: '$pageview',
+  properties: {
+    $current_url: 'https://example.com'
+  }
+})```
 
 # Development
 
