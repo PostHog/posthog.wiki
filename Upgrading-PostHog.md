@@ -9,6 +9,8 @@ The easiest way to upgrade Heroku is.
 
 ## Upgrading from before 3 March 2020?
 
-If you last updated PostHog before 3 March 2020, AND you have a lot of events, there is one migrations (0027) that might take a long time and freeze your app in the process.
+If you last updated PostHog before 3 March 2020, AND you have a lot of events, there is one migrations (0027) that might take a long time.
 
 To avoid this, _before_ you migrate, run `python manage.py migrate_elementgroup` to pre-migrate elements across.
+
+If you only have a few thousand events, you probably don't need to worry about this.
