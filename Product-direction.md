@@ -6,13 +6,13 @@ To see what we’re working on, and what the software does, visit the feature li
 
 ### Free edition (Open source – MIT)
 
-This is designed for individual developers to use for non-commercial or very new commercial projects.
+This is designed for individual or smaller teams of developers to use for non-commercial or smaller commercial projects.
 
 The repo can be found at the PostHog GitHub.
 
 ### Growth edition (PostHog Growth license required)
 
-This is designed for companies with basic product analytics needs – multiple users logged into the same account. We are seeking beta customers for this.
+This is designed for companies needing more sophisticated analytics such as ab testing or more scalable databases for high traffic.
 
 ### Ultimate edition (PostHog Ultimate license required)
 
