@@ -24,6 +24,7 @@ We’ve found that almost every time we QA something, we find something that wou
     a. If the environment was already deployed, it should look something like this:
 
     b. if it says ‘This branch was not deployed’ go to the Heroku pipeline and click ‘Create review app’
+
     c. if the PR was submitted from a fork, you'll need to test the change locally. 
 
 
