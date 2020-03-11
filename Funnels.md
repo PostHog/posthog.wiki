@@ -8,6 +8,8 @@ There are many valuable use cases for this data:
  
 A funnel is a series of Actions.
 
+You can watch a short training video on Funnels here - https://youtu.be/eaYH-T6zhKI
+
 ## Creating a funnel
 
 To create a funnel, go to ‘Funnels’ in the left hand navigation:
