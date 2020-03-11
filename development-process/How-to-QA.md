@@ -21,7 +21,7 @@ We’ve found that almost every time we QA something, we find something that wou
 
 2. Go to the Heroku test environment
 
-    a. If the environment was already deployed, it should look something like this:
+    a. If the environment was already deployed, it should say "This branch was successfully deployed"
 
     b. if it says ‘This branch was not deployed’ go to the Heroku pipeline and click ‘Create review app’
 
