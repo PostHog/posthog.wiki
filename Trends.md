@@ -6,7 +6,7 @@ These are useful for monitoring which parts of your products are being used repe
 
 Go to ’Trends’ in the left hand navigation:
 
-![Left hand navigation - trends highlighted](https://posthog.com/wp-content/uploads/2020/02/Screenshot-2020-02-09-at-17.24.16.png)
+![Left hand navigation - trends highlighted](https://posthog.com/wp-content/uploads/2020/03/Posthog.png)
 
 You can now see the trend in these actions over time.
 
