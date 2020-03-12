@@ -92,6 +92,25 @@ posthog.capture('$pageview');
 
 This will automatically send the current URL.
 
+## Super properties
+
+You can register 'global' properties for a user, that will persist between sessions. Every `capture` call will include these properties. These are not to be confused with the `people.set` call, which stores properties against the User object (rather than against every event).
+
+```js
+posthog.register({
+    "icecream pref": "vanilla",
+    "team_id": 22
+})
+```
+
+If you register a property multiple times, the next event will use the new value of that property. If you want to register a property once (for ad campaign properties for example) you can use `register_once`.
+
+```js
+posthog.register_once({
+    "campaign source": "twitter"
+})
+```
+
 ## Opt users out
 
 PostHog JS offers a function to opt users out based on the cookie dialog.
