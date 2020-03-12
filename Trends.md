@@ -8,9 +8,13 @@ Go to ’Trends’ in the left hand navigation:
 
 ![Left hand navigation - trends highlighted](https://posthog.com/wp-content/uploads/2020/03/Posthog.png)
 
+Select the actions you want to see trends of in the menu
+
+![Trends, action selection](https://posthog.com/wp-content/uploads/2020/03/Posthog-1.png)
+
 You can now see the trend in these actions over time.
 
-![Action trends](https://posthog.com/wp-content/uploads/2020/02/Screenshot-2020-02-09-at-17.27.01-1024x730.png)
+![Action trends](https://posthog.com/wp-content/uploads/2020/03/Posthog-2.png)
 
 ## Trend filtering
 
