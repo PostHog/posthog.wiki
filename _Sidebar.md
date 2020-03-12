@@ -14,7 +14,7 @@
 * [Features](https://github.com/PostHog/posthog/wiki/Features)
   * [Actions](https://github.com/PostHog/posthog/wiki/Actions)
     * [Live actions](https://github.com/PostHog/posthog/wiki/Live-actions)
-    * [Action trends](https://github.com/PostHog/posthog/wiki/Action-trends)
+    * [Trends](https://github.com/PostHog/posthog/wiki/Trends)
   * [Users](https://github.com/PostHog/posthog/wiki/Users)
     * [Cohorts](https://github.com/PostHog/posthog/wiki/Cohorts)
   * [Events](https://github.com/PostHog/posthog/wiki/Events)
