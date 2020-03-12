@@ -1,10 +1,10 @@
-Action trends are a very powerful way to visualize how actions are varying over time.
+Trends are a very powerful way to visualize how actions are varying over time.
 
 These are useful for monitoring which parts of your products are being used repeatedly.
 
 ## Viewing action trends
 
-Go to ‘Actions’>’Trends’ in the left hand navigation:
+Go to ’Trends’ in the left hand navigation:
 
 ![Left hand navigation - trends highlighted](https://posthog.com/wp-content/uploads/2020/02/Screenshot-2020-02-09-at-17.24.16.png)
 
