@@ -1,7 +1,8 @@
 PostHog captures almost every event by default.
 
 * Every page view
-* Every form submission
+* Every click on a link, button, input or other form element
+* Every change of an input element
 
 The advantage of this approach (the vast majority of other tracking software requires you to push events) is that it means you will never lose any tracking data.
 
