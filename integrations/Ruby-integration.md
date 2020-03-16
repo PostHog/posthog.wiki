@@ -1,6 +1,6 @@
 # PostHog Ruby Integration
 
-[Click here for the Posthog-Ruby library](https://github.com/posthog/posthog-ruby). This is an optional library you can install if you're working with Ruby. This page of the docs refers specifically to the Posthog-Ruby library.
+This is an optional library you can install if you're working with Ruby. This page of the docs refers specifically to the Posthog-Ruby library.
 
 Official PostHog Ruby library to capture and send events to any PostHog instance (including PostHog.com).
 
