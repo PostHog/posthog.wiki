@@ -4,6 +4,7 @@
   * [Scaling PostHog](https://github.com/PostHog/posthog/wiki/Scaling-PostHog)
   * [Upgrading PostHog](https://github.com/PostHog/posthog/wiki/Upgrading-PostHog)
 * [Snippet installation](https://github.com/PostHog/posthog/wiki/Snippet-installation)
+
 [Integrations](https://github.com/PostHog/posthog/wiki/Integrations)
 * [JS](https://github.com/PostHog/posthog/wiki/JS-integration)
 * [Node](https://github.com/PostHog/posthog/wiki/node-integration)
