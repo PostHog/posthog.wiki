@@ -45,6 +45,7 @@ docker-compose up -d
 If you run your Postgres database somewhere else (like RDS, or just a different server) you can set the DATABASE_URL property, and remove `services -> db` and `depends_on: - db` from your docker-compose file.
 
 **K8s**
+
 Here's an example configmap you can use
 ```yaml
 kind: Deployment
@@ -73,11 +74,7 @@ spec:
         - name: IS_DOCKER
           value: "true"
         - name: SECRET_KEY
-          value: "---"
-        - name: IS_BEHIND_PROXY
-          value: "true"
-        - name: DISABLE_SECURE_SSL_REDIRECT
-          value: "true"
+          value: "<enter secret key here>"
         - name: DATABASE_URL
           valueFrom:
             secretKeyRef:
