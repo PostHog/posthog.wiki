@@ -29,6 +29,10 @@ We recommend getting at the very least a `hobby-dev` Postgres and Dyno for low v
 
 Using the [posthog/posthog:latest](https://hub.docker.com/r/posthog/posthog) Docker image.
 
+**Secret key**
+
+Secret keys are used to encrypt cookies, password reset emails [and other things](https://docs.djangoproject.com/en/3.0/ref/settings/#secret-key). To generate a secret key, run `python -c "import random,string;print(''.join([random.SystemRandom().choice(\"{}{}{}\".format(string.ascii_letters, string.digits, string.punctuation)) for i in range(63)]).replace('\\'','\\'\"\\'\"\\''))";`
+
 **On Ubuntu**
 
 1. [Install Docker](https://docs.docker.com/installation/ubuntulinux/)
