@@ -8,7 +8,7 @@ There are many valuable use cases for this data:
  
 A funnel is a series of Actions.
 
-You can watch a short training video on Funnels here  
+You can watch a short training video on Funnels here:
 
 [![Funnels Training Video](http://img.youtube.com/vi/eaYH-T6zhKI/0.jpg)](http://www.youtube.com/watch?v=eaYH-T6zhKI)
 
