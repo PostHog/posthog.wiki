@@ -25,12 +25,14 @@ We recommend getting at the very least a `hobby-dev` Postgres and Dyno for low v
 
 [Click here](https://github.com/PostHog/posthog/wiki/Upgrading-PostHog) for instructions on upgrading PostHog on Heroku to the latest version.
 
-### Running behind a proxy?
-See [running behind a proxy](https://github.com/PostHog/posthog/wiki/Running-behind-a-proxy) for instructions on how to set that up.
+
 
 ## Docker
 
 Using the [posthog/posthog:latest](https://hub.docker.com/r/posthog/posthog) Docker image.
+
+### Running behind a proxy?
+See [running behind a proxy](https://github.com/PostHog/posthog/wiki/Running-behind-a-proxy) for instructions on how to set that up.
 
 ### Secret key
 
