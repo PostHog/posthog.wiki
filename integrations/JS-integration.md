@@ -72,6 +72,15 @@ If a user was previously anonymous (because they hadn't signed up or logged in y
 posthog.identify('[user unique id]');
 ```
 
+Warning! You can't call identify straight after an .init (as .init sends a page view, probably with the user's anonymous id. To combat this, you can call .init with a callback, in which you can call identify.
+
+```js
+posthog.init('[your api key]', {
+    api_host: 'https://posthog.[your-domain].com',
+    loaded: function(posthog) { posthog.identify('[user unique id]'); }
+});
+```
+
 ## Sending user information
 An ID alone might not be enough to work out which user is who within PostHog. That's why it's useful to send over more metadata of the user. At minimum, we recommend sending the `email` property, which is also what we use to display in PostHog.
 
