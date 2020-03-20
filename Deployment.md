@@ -37,7 +37,7 @@ Secret keys are used to encrypt cookies, password reset emails [and other things
 python -c "import random,string;print(''.join([random.SystemRandom().choice(\"{}{}{}\".format(string.ascii_letters, string.digits, string.punctuation)) for i in range(63)]).replace('\\'','\\'\"\\'\"\\''))";
 ```
 
-**On Ubuntu**
+**On Ubuntu/Mac**
 
 1. [Install Docker](https://docs.docker.com/installation/ubuntulinux/)
 2. [Install Docker Compose](https://docs.docker.com/compose/install/)
@@ -51,6 +51,8 @@ docker-compose up -d
 ```
 
 If you run your Postgres database somewhere else (like RDS, or just a different server) you can set the DATABASE_URL property, and remove `services -> db` and `depends_on: - db` from your docker-compose file.
+
+If you're running locally, make sure to add `DEBUG: 1` as an environment variable, otherwise you'll get stuck in an infinite loop of SSL redirects.
 
 **K8s**
 
