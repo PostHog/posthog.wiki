@@ -11,8 +11,8 @@ For example, a typical action might be one of the following:
 * ‘Watch movie – clicked’
 
 You can watch our tutorial videos on Actions here:
-- https://www.youtube.com/watch?v=7RcVfsXHG58
-- https://www.youtube.com/watch?v=NezwIa_PihU
+- https://youtu.be/7RcVfsXHG58
+- https://youtu.be/NezwIa_PihU
 
 ## Creating a new action 
 
