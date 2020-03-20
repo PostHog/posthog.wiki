@@ -130,6 +130,14 @@ To opt a user back in
 posthog.opt_in_captureing();
 ```
 
+## Reset after logout
+
+If a user is logged out, you probably want to call reset to unset any distinct_ids. This is especially important if your users are sharing a computer, as otherwise all of those users will be grouped together into 1 user.
+
+```js
+posthog.reset();
+```
+
 ## Complete signup psuedocode
 
 As an example, here is how to put some of the above concepts together.
