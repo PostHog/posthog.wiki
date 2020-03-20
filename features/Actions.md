@@ -12,8 +12,7 @@ For example, a typical action might be one of the following:
 
 You can watch our tutorial videos on Actions here:
 [![Actions video](http://img.youtube.com/vi/7RcVfsXHG58/0.jpg)](http://www.youtube.com/watch?v=7RcVfsXHG58)
-
-- https://youtu.be/NezwIa_PihU
+[![Actions Toolbar](http://img.youtube.com/vi/NezwIa_PihU/0.jpg)](http://www.youtube.com/watch?v=NezwIa_PihU)
 
 ## Creating a new action 
 
