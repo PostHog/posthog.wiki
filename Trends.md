@@ -2,9 +2,10 @@ Trends are a very powerful way to visualize how actions are varying over time.
 
 These are useful for monitoring which parts of your products are being used repeatedly.
 
-You can watch our short Trends training videos here 
-- https://youtu.be/q39B-QAFZUI
-- https://youtu.be/8IsCrLOpRCw
+You can watch our short Trends training videos here:
+
+[![IMAGE ALT TEXT HERE](http://img.youtube.com/vi/q39B-QAFZUI/0.jpg)](http://www.youtube.com/watch?v=q39B-QAFZUI)
+[![IMAGE ALT TEXT HERE](http://img.youtube.com/vi/8IsCrLOpRCw/0.jpg)](http://www.youtube.com/watch?v=8IsCrLOpRCw) 
 
 ## Viewing action trends
 
