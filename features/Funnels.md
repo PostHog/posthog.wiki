@@ -18,19 +18,19 @@ To create a funnel, go to ‘Funnels’ in the left hand navigation:
 
 ![left hand navigation - funnels selected](https://posthog.com/wp-content/uploads/2020/02/Screenshot-2020-02-09-at-20.48.20.png)
 
-Click ‘New funnel’ to begin, you’ll be taken to a page showing statistics on any existing funnels you have built:
+You’ll be taken to a page showing statistics on any existing funnels you have built, Click ‘New funnel’ to begin:
 
-![New funnel button](https://posthog.com/wp-content/uploads/2020/02/Screenshot-2020-02-09-at-20.52.55.png)
+![New funnel button](https://posthog.com/wp-content/uploads/2020/03/Posthog-8.png)
 
 ### Adding actions
 
 Next, create  the first in the series of Actions:
 
-![Select action in each funnel step](https://posthog.com/wp-content/uploads/2020/02/Screenshot-2020-02-09-at-20.54.55.png)
+![Select action in each funnel step](https://posthog.com/wp-content/uploads/2020/03/Posthog-9.png)
 
 Add more Actions as needed:
 
-![Add more actions if needed](https://posthog.com/wp-content/uploads/2020/02/Screenshot-2020-02-09-at-20.55.45.png)
+![Add more actions if needed](https://posthog.com/wp-content/uploads/2020/03/Posthog-10.png)
 
 You'll end up with a graph - something like this:
 
