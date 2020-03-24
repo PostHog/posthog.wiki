@@ -4,7 +4,7 @@ The most critical thing that PostHog does is to capture Events from your website
 
 Go to ‘Events’ in the left hand navigation:
 
-![left hand navigation - events selected](https://posthog.com/wp-content/uploads/2020/02/Screenshot-2020-02-09-at-18.04.32.png)
+![left hand navigation - events selected](https://posthog.com/wp-content/uploads/2020/03/Posthog-15.png)
 
 You will see a live feed of Events as they are happening.
 
