@@ -27,7 +27,7 @@ You can choose to view just the events at a particular Path. The quickest way to
 
 Alternatively, you can filter the Events:
 
-![event filtering](https://posthog.com/wp-content/uploads/2020/02/Screenshot-2020-02-09-at-18.08.41.png)
+![event filtering](https://posthog.com/wp-content/uploads/2020/03/Posthog-11.png)
 
 You can have one or more filters.
 
