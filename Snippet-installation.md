@@ -22,6 +22,16 @@ Paste this into the  tags of your application, ideally just above the </head> ta
 
 We recommend putting PostHog both on your homepage and your application if applicable. That means you'll be able to follow a user from the moment they come onto your website, all the way through signup and actually using your product.
 
+## Adding multiple urls 
+
+PostHog can also support tracking across multiple urls and domains. In Setup you can select '+ Add Another URL'
+
+![Select urls](https://posthog.com/wp-content/uploads/2020/03/Posthog-14.png)
+
+You can then enter multiple urls that you would like to track activity for.
+
+![setup multiple urls](https://posthog.com/wp-content/uploads/2020/03/setupmultipleurls.gif)
+
 ## Verify events tracking
 
 To check events tracking is working, navigate to your application and check you can see the snippet in the right place.
