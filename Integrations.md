@@ -8,6 +8,6 @@ PostHog provides a bunch of libraries to send events from your app to your PostH
 
 ### [Ruby](https://github.com/PostHog/posthog/wiki/ruby-integration)
 
-## [PHP](https://github.com/PostHog/posthog/wiki/PHP-integration)
+### [PHP](https://github.com/PostHog/posthog/wiki/PHP-integration)
 
 ### [REST API](https://github.com/PostHog/posthog/wiki/api)
