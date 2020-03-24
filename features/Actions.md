@@ -22,9 +22,9 @@ Action Toolbar
 
 ## Creating a new action 
 
-To get started with Actions, go to the Actions section in the left hand navigation:
+To get started with Actions, go to the 'Events' section in the left hand navigation which will open up 'Actions:
 
-![Left hand nav - actions highlighted](https://posthog.com/wp-content/uploads/2020/02/Screenshot-2020-02-09-at-13.57.41.png)
+![Left hand nav - actions highlighted](https://posthog.com/wp-content/uploads/2020/03/Posthog-17.png)
 
 ## Creating front end Actions
 
@@ -36,9 +36,27 @@ Before creating an Action, you must have provided the domain you will be using P
 
 The simplest way to create a front-end based Action is to visit your application, and to use PostHog’s toolbar to tag the elements that are relevant.
 
-To create a new Action, click the pop out button at the top right of the Actions page:
+To create a new Action, click 'New Action' button at the top right of the Actions page:
 
-![Pop out actions](https://posthog.com/wp-content/uploads/2020/02/Screenshot-2020-02-09-at-14.02.06-1024x151.png)
+![Pop out actions](https://posthog.com/wp-content/uploads/2020/03/Posthog-18.png)
+
+This will open a the New Action page with the 3 types of Actions you can record:
+
+* Frontend Element
+* Custom Event
+* Page view
+
+![New action page](https://posthog.com/wp-content/uploads/2020/03/Posthog-19.png)
+
+Page views can match urls containing a string or match exactly.
+
+![page view action](https://posthog.com/wp-content/uploads/2020/03/Posthog-20.png)
+
+Custom Events can be sent to your PostHog instance by API we have several libraries to allow you to do [this](https://github.com/PostHog/posthog/wiki/Integrations).
+
+Frontend Elements can be selected directly on your site, click 'Select element on site'.
+
+![toolbar pop up](https://posthog.com/wp-content/uploads/2020/03/Posthog-21.png)
 
 This will pop open the domain you provided in Setup.
 
