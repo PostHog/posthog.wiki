@@ -53,3 +53,16 @@ For example, if you ran a movie streaming service, you could monitor ‘Play but
 
 ![trend segmentation by event property](https://posthog.com/wp-content/uploads/2020/02/Screenshot-2020-02-09-at-17.35.24.png)
 
+### Trend segmentation by Stickiness
+
+Trend graphs will show numbers by volume as default, it is possible to show this as stickiness. Instead of the total number of times this action had been completed it will chart the graph as the number of consecutive days a unique user has performed that action. This will allow you to optimize for repeatable actions. 
+
+To do this select 'Shown As'
+
+![stickiness](https://posthog.com/wp-content/uploads/2020/03/Posthog-6.png)
+
+And the graph will convert to Stickiness.
+
+![stickiness image 2](https://posthog.com/wp-content/uploads/2020/03/Posthog-7.png)
+
+
