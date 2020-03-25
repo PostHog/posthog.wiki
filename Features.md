@@ -1,5 +1,7 @@
 NB email sales@posthog.com if you wish to be upgraded.
 
+You can watch a short demo video showcasing our current feature set here: https://youtu.be/vGy9gzMAAes
+
 |Category|Feature|Status|Notes|Free Edition|Growth Edition|Ultimate Edition|
 |--- |--- |--- |--- |--- |--- |--- |
 |Product/website tracking|Retroactive JS event capture|✔️||✔|✔|✔|
