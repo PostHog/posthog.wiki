@@ -18,7 +18,10 @@ In your app, set your api key **before** making any calls.
 ```javascript
 import PostHog from 'posthog-node'
 
-const client = new PostHog('API key', {host: 'https://posthog.[your domain].com'})
+const client = new PostHog(
+  'API key',
+  {host: 'https://posthog.[your domain].com'} // You can remove this line if you're using app.posthog.com
+)
 ```
 
 You can find your key in the /setup page in PostHog.
