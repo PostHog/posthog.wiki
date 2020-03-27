@@ -12,13 +12,15 @@ This library uses an internal queue to make calls non-blocking and fast. It also
 pip install posthog
 ```
 
-In your app, import the posthog library and set your api key **before** making any calls.
+In your app, import the posthog library and set your api key and host **before** making any calls.
 
 ```python
 import posthog
 
 posthog.api_key = 'YOUR API KEY'
-posthog.host = 'https://posthog.[your domain].com' # You can remove this line if you're using app.posthog.com
+
+# You can remove this line if you're using app.posthog.com
+posthog.host = 'https://posthog.[your domain].com'
 ```
 
 You can find your key in the /setup page in PostHog.
