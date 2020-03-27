@@ -1,5 +1,7 @@
 PostHog tracks user behaviour, whether or not the User is logged in and identifiable.
 
+A short video on Users can be found here: https://youtu.be/8_SsZW1v56Q
+
 ## Viewing user list
 
 Go to the ‘Users’ list in the left hand navigation:
