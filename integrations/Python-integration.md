@@ -18,6 +18,7 @@ In your app, import the posthog library and set your api key **before** making a
 import posthog
 
 posthog.api_key = 'YOUR API KEY'
+posthog.host = 'https://posthog.[your domain].com' # You can remove this line if you're using app.posthog.com
 ```
 
 You can find your key in the /setup page in PostHog.
@@ -108,6 +109,8 @@ import posthog
 class YourAppConfig(AppConfig):
     def ready(self):
         posthog.api_key = 'your key'
+        posthog.host = 'https://posthog.[your domain].com' # You can remove this line if you're using app.posthog.com
+
 ```
 
 Then, anywhere else in your app you can do
