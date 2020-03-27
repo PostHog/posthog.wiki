@@ -10,6 +10,8 @@ You can use the cohorts to:
   * "Are people at company X using the app much?"
   * "Is the number of Daily Active Users going up or down over time?"
 
+A short video on Cohorts can be found here: https://youtu.be/8_SsZW1v56Q
+
 # Creating a new cohort
 
 Go to 'Users' in the left hand navigation.
