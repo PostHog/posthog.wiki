@@ -20,7 +20,11 @@ And then install the dependencies:
 
 In your app, set your api key before making any calls.
 
-`PostHog::init("YOUR_API_KEY");`
+```php
+PostHog::init("YOUR_API_KEY",
+  array('host' => 'https://posthog.[your-domain].com') // You can remove this line if you're using app.posthog.com
+);
+```
 
 You can find your key in the /setup page in PostHog.
 
