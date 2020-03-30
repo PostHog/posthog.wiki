@@ -1,3 +1,17 @@
+## Creating a PR
+
+Ideally every PR is related to an issue. To create a branch, use the issue number inside the branch name, with a description of what the pr does:
+
+```bash
+git checkout -b 298-clicking-on-live-actions-opens-multiple
+```
+
+The commit needs to include the issue number too, so that it automatically links the PR to the issue:
+
+```bash
+git commit -m "Closes #298 clicking on live actions opens multiple
+```
+
 ## How to test
 
 ### Backend
