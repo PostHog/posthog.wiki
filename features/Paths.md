@@ -1,5 +1,7 @@
 Paths are PostHog's way of letting you, inspect free form how traffic is flowing through your application. A path can be comprised of any action (such as pageviews, or button clicks, or a combination of both).
 
+A short training video on Paths can be found here: https://youtu.be/cOCyLr0kXcU
+
 The kind of ways Paths can be helpful are as follows:
 
 * Understand where traffic is landing into your application or website
