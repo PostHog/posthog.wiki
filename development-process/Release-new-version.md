@@ -6,3 +6,8 @@ To release a new version:
 2. Update `VERSION` in `posthog/settings.py` AND `posthog-production/settings.py`
 3. `git tag -a [version] -m "Version [version]"`
 4. `git push origin head --tags`
+
+Once a new docker image has been built for the new version:
+
+1. Edit the two versions in this file: https://github.com/PostHog/charts/blob/master/posthog/Chart.yaml
+2. Change the tag in this file: https://github.com/PostHog/charts/blob/master/posthog/values.yaml#L6
