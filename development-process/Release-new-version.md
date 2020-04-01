@@ -7,7 +7,9 @@ To release a new version:
 3. `git tag -a [version] -m "Version [version]"`
 4. `git push origin head --tags`
 
-Once a new docker image has been built for the new version:
+Once a new docker image has been built for the new version, open the [charts](https://github.com/PostHog/charts) repo and make the changes:
 
-1. Edit the two versions in this file: https://github.com/PostHog/charts/blob/master/posthog/Chart.yaml
-2. Change the tag in this file: https://github.com/PostHog/charts/blob/master/posthog/values.yaml#L6
+1. Edit the two versions in [Chart.yaml](https://github.com/PostHog/charts/blob/master/posthog/Chart.yaml)
+2. Change the docker tag in [values.yaml](https://github.com/PostHog/charts/blob/master/posthog/values.yaml#L6)
+3. `git tag -a [version] -m "Version [version]"`
+4. `git push origin head --tags`
