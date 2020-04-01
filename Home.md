@@ -1,1 +1,1 @@
-These docs have been migrated to [PostHog Docs](https//docs.posthog.com).
+These docs have been migrated to [PostHog Docs](https//docs.posthog.com/#/).
