@@ -11,5 +11,6 @@ Once a new docker image has been built for the new version, open the [charts](ht
 
 1. Edit the two versions in [Chart.yaml](https://github.com/PostHog/charts/blob/master/posthog/Chart.yaml)
 2. Change the docker tag in [values.yaml](https://github.com/PostHog/charts/blob/master/posthog/values.yaml#L6)
-3. `git tag -a [version] -m "Version [version]"`
-4. `git push origin head --tags`
+3. `git commit -m 'Bump PostHog app version to 1.0.XX, release chart version 1.0.YY'`
+4. `git tag -a 1.0.YY -m "Version 1.0.YY"`
+5. `git push && git push origin head --tags`
