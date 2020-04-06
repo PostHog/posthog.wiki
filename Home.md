@@ -1,1 +1,1 @@
-These docs have been migrated to http://docs.posthog.com
+These docs have been migrated to https://docs.posthog.com
